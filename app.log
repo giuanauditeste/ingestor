@@ -1,0 +1,67 @@
+2025-10-07 18:56:54,395 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Encontrados 3 chunks associados ao épico 151
+2025-10-07 18:56:54,396 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Calculando scores individuais para 3 chunks...
+2025-10-07 18:56:54,396 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 151 (índice 0) - Score: 0.286
+2025-10-07 18:56:54,396 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 153 (índice 2) - Score: 0.495
+2025-10-07 18:56:54,396 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 154 (índice 3) - Score: 0.315
+2025-10-07 18:56:54,403 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunks selecionados por score:
+2025-10-07 18:56:54,403 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 1: ID 153 (índice 2) - Score: 0.495
+2025-10-07 18:56:54,404 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 2: ID 154 (índice 3) - Score: 0.315
+2025-10-08 11:13:24,851 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Encontrados 3 chunks associados ao épico 151
+2025-10-08 11:13:24,854 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Calculando scores individuais para 3 chunks...
+2025-10-08 11:13:24,864 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 151 (índice 0) - Score: 0.286
+2025-10-08 11:13:24,875 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 153 (índice 2) - Score: 0.495
+2025-10-08 11:13:24,879 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 154 (índice 3) - Score: 0.315
+2025-10-08 11:13:24,880 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunks selecionados por score:
+2025-10-08 11:13:24,882 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 1: ID 153 (índice 2) - Score: 0.495
+2025-10-08 11:13:24,883 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 2: ID 154 (índice 3) - Score: 0.315
+2025-10-13 18:22:39,923 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Encontrados 4 chunks associados ao épico 410
+2025-10-13 18:22:39,926 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Calculando scores individuais para 4 chunks...
+2025-10-13 18:22:39,927 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 392 (índice 1) - Score: 0.323
+2025-10-13 18:22:39,928 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 394 (índice 3) - Score: 0.355
+2025-10-13 18:22:39,928 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 395 (índice 4) - Score: 0.619
+2025-10-13 18:22:39,935 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 391 (índice 0) - Score: 0.480
+2025-10-13 18:22:39,935 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunks selecionados por score:
+2025-10-13 18:22:39,936 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 1: ID 395 (índice 4) - Score: 0.619
+2025-10-13 18:22:39,936 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 2: ID 391 (índice 0) - Score: 0.480
+2025-10-14 14:39:28,724 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Encontrados 2 chunks associados ao épico 415
+2025-10-14 14:39:28,724 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Calculando scores individuais para 2 chunks...
+2025-10-14 14:39:28,724 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 396 (índice 0) - Score: 0.548
+2025-10-14 14:39:28,724 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk ID 399 (índice 3) - Score: 0.600
+2025-10-14 14:39:28,732 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunks selecionados por score:
+2025-10-14 14:39:28,735 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 1: ID 399 (índice 3) - Score: 0.600
+2025-10-14 14:39:28,737 - app.utils.prompt_utils - INFO - [CHUNK SELECTION] Chunk 2: ID 396 (índice 0) - Score: 0.548
+2025-10-20 16:31:41,290 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/system/pt': FOUND
+2025-10-20 16:31:41,295 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/user/pt': FOUND
+2025-10-20 16:31:41,301 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/assistant/pt': FOUND
+2025-10-20 16:32:39,709 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/system/pt': FOUND
+2025-10-20 16:32:39,715 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/user/pt': FOUND
+2025-10-20 16:32:39,719 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/assistant/pt': FOUND
+2025-10-20 16:32:39,719 - app.utils.prompts - INFO - Prompts carregados para epic_detection_from_chunk em português (código: pt)
+2025-10-20 16:32:39,728 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='system', language_code='en'.
+2025-10-20 16:32:39,734 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='user', language_code='en'.
+2025-10-20 16:32:39,738 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='assistant', language_code='en'.
+2025-10-20 16:32:39,744 - app.utils.prompts - ERROR - Missing system or user prompt templates for 'epic_detection_from_chunk' in 'inglês' (code: 'en').
+2025-10-20 16:32:39,751 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='system', language_code='es'.
+2025-10-20 16:32:39,755 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='user', language_code='es'.
+2025-10-20 16:32:39,769 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='assistant', language_code='es'.
+2025-10-20 16:32:39,770 - app.utils.prompts - ERROR - Missing system or user prompt templates for 'epic_detection_from_chunk' in 'espanhol' (code: 'es').
+2025-10-20 16:32:39,782 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/system/pt': FOUND
+2025-10-20 16:32:39,787 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/user/pt': FOUND
+2025-10-20 16:32:39,801 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/assistant/pt': FOUND
+2025-10-20 16:32:39,805 - app.utils.prompts - INFO - Prompts carregados para epic_detection_from_chunk em pt (código: pt)
+2025-10-20 16:32:39,819 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='system', language_code='en'.
+2025-10-20 16:32:39,837 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='user', language_code='en'.
+2025-10-20 16:32:39,854 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='assistant', language_code='en'.
+2025-10-20 16:32:39,866 - app.utils.prompts - ERROR - Missing system or user prompt templates for 'epic_detection_from_chunk' in 'en' (code: 'en').
+2025-10-20 16:32:39,875 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='system', language_code='es'.
+2025-10-20 16:32:39,885 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='user', language_code='es'.
+2025-10-20 16:32:39,895 - app.utils.prompts - WARNING - No active prompt template found for artifact_type='epic_detection_from_chunk', prompt_type='assistant', language_code='es'.
+2025-10-20 16:32:39,898 - app.utils.prompts - ERROR - Missing system or user prompt templates for 'epic_detection_from_chunk' in 'es' (code: 'es').
+2025-10-20 16:32:39,911 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/system/pt': FOUND
+2025-10-20 16:32:39,917 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/user/pt': FOUND
+2025-10-20 16:32:39,931 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/assistant/pt': FOUND
+2025-10-20 16:32:39,935 - app.utils.prompts - INFO - Prompts carregados para epic_detection_from_chunk em português (código: pt)
+2025-10-20 16:46:43,565 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/system/pt': FOUND
+2025-10-20 16:46:43,579 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/user/pt': FOUND
+2025-10-20 16:46:43,583 - app.utils.prompts - INFO - DB QUERY RESULT for 'epic_detection_from_chunk/assistant/pt': FOUND
+2025-10-20 16:46:43,593 - app.utils.prompts - INFO - Prompts carregados para epic_detection_from_chunk em português (código: pt)

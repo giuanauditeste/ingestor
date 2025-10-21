@@ -1,0 +1,2 @@
+ALTER TABLE prompt_templates
+ALTER COLUMN version TYPE VARCHAR(20) USING version::VARCHAR(20);

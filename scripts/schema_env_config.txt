@@ -1,0 +1,15 @@
+# Configuração para usar o schema 'ingestor_api'
+# Adicione esta linha ao seu arquivo .env:
+
+# Opção 1: Modificar DATABASE_URL para incluir o schema
+# DATABASE_URL=postgresql://user:password@host:port/database?options=-csearch_path=ingestor_api,public
+
+# Opção 2: Definir schema padrão no banco (recomendado para produção)
+# ALTER DATABASE your_database_name SET search_path TO ingestor_api, public;
+
+# Opção 3: Configurar na conexão SQLAlchemy (já implementado)
+# A aplicação já está configurada para usar o schema automaticamente
+
+# Para verificar se está funcionando:
+# SELECT current_schema();
+# SHOW search_path;

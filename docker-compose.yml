@@ -1,0 +1,82 @@
+services:
+  preprocess_api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: preprocess_api_service
+    command: "gunicorn 'app.main:create_app()' -w 2 -k uvicorn.workers.UvicornWorker -b 0.0.0.0:8001"
+    ports:
+      - "8001:8001"
+    env_file:
+      - ./.env
+    environment:
+      - DATABASE_URL=${DATABASE_URL}
+      - CELERY_BROKER_URL=${CELERY_BROKER_URL}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CHOSEN_LLM=${CHOSEN_LLM}
+      - OPENAI_MODEL=${OPENAI_MODEL}
+      - GEMINI_MODEL=${GEMINI_MODEL}
+      - TEMPERATURE=${TEMPERATURE}
+      - MAX_TOKENS_LLM_OUTPUT=${MAX_TOKENS_LLM_OUTPUT}
+      - TOP_P=${TOP_P}
+      - RABBITMQ_HOST=${RABBITMQ_HOST}
+      # - RABBITMQ_PORT=${RABBITMQ_PORT}
+      - RABBITMQ_USER=${RABBITMQ_USER}
+      - RABBITMQ_PASSWORD=${RABBITMQ_PASSWORD}
+      # - RABBITMQ_VHOST=${RABBITMQ_VHOST}
+      - ANONYMIZATION_ENABLED=${ANONYMIZATION_ENABLED}
+    networks:
+      - preprocess_network
+
+  preprocess_worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: preprocess_worker_service
+    command: "celery -A app.celery_app worker --loglevel=INFO --concurrency=1"
+    env_file:
+      - ./.env
+    environment:
+      - DATABASE_URL=${DATABASE_URL}
+      - CELERY_BROKER_URL=${CELERY_BROKER_URL}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - CHOSEN_LLM=${CHOSEN_LLM}
+      - OPENAI_MODEL=${OPENAI_MODEL}
+      - GEMINI_MODEL=${GEMINI_MODEL}
+      - TEMPERATURE=${TEMPERATURE}
+      - MAX_TOKENS_LLM_OUTPUT=${MAX_TOKENS_LLM_OUTPUT}
+      - TOP_P=${TOP_P}
+      - RABBITMQ_HOST=${RABBITMQ_HOST}
+      # - RABBITMQ_PORT=${RABBITMQ_PORT}
+      - RABBITMQ_USER=${RABBITMQ_USER}
+      - RABBITMQ_PASSWORD=${RABBITMQ_PASSWORD}
+      # - RABBITMQ_VHOST=${RABBITMQ_VHOST}
+      - RABBITMQ_PREPROCESS_NOTIFICATION_QUEUE=${RABBITMQ_PREPROCESS_NOTIFICATION_QUEUE}
+      - ANONYMIZATION_ENABLED=${ANONYMIZATION_ENABLED}
+      - CHUNK_SIZE=${CHUNK_SIZE}
+      - CHUNK_OVERLAP=${CHUNK_OVERLAP}
+      - TOKENIZER_NAME=${TOKENIZER_NAME}
+    depends_on:
+      - preprocess_api
+    networks:
+      - preprocess_network
+
+  streamlit_tester_ui:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    container_name: streamlit_tester_ui
+    ports:
+      - "8501:8501"
+    env_file:
+      - ./.env
+    depends_on:
+      - preprocess_api
+    networks:
+      - preprocess_network
+
+networks:
+  preprocess_network:
+    driver: bridge

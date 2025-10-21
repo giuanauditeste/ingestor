@@ -1,0 +1,43 @@
+{
+  "phase": "DETECTION",
+  "timestamp": "2025-09-28T10:00:34.650546",
+  "total_epics": 6,
+  "epics": [
+    {
+      "id": 108,
+      "title": "Automação e Inteligência em Gestão de Projetos Ágeis",
+      "description": "Desenvolver uma plataforma que utiliza automação e inteligência artificial para melhorar a gestão de projetos ágeis, oferecendo insights inteligentes, automação na geração de documentação e integração com ferramentas populares, visando uma redução significativa no tempo de planejamento e aumento na qualidade dos artefatos.",
+      "tags": []
+    },
+    {
+      "id": 109,
+      "title": "Integração com Ferramentas e Sistemas Externos",
+      "description": "Implementar funcionalidades para integrar a plataforma com ferramentas e sistemas externos, permitindo sincronização bidirecional e facilitando a comunicação e gestão de artefatos.",
+      "tags": []
+    },
+    {
+      "id": 110,
+      "title": "Desenvolvimento de Sistemas Complementares",
+      "description": "Criar sistemas complementares como um sistema de chat inteligente para discussões de artefatos, um sistema de consultas contextuais e um sistema de pagamento e gestão de planos.",
+      "tags": []
+    },
+    {
+      "id": 111,
+      "title": "Monetização e Gestão de Assinaturas",
+      "description": "Implementar estratégias de monetização através de diferentes planos de assinatura e funcionalidades de faturamento automático e gestão de assinaturas.",
+      "tags": []
+    },
+    {
+      "id": 112,
+      "title": "Arquitetura e Infraestrutura de Aplicações",
+      "description": "Desenvolver e manter uma arquitetura robusta para suportar aplicações web e móveis, incluindo aspectos como API Gateway, processamento de documentos, gerenciamento de estado e containerização.",
+      "tags": []
+    },
+    {
+      "id": 113,
+      "title": "Requisitos Não Funcionais de Performance e Disponibilidade",
+      "description": "Garantir que a plataforma atenda requisitos não funcionais críticos como tempo de resposta da API abaixo de 200ms e alta disponibilidade.",
+      "tags": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scores": {
+    "scope_coverage": 4,
+    "chunk_coverage": 3,
+    "granularity": 5,
+    "epic_fidelity": 4,
+    "clarity": 4,
+    "technical_feasibility": 3,
+    "business_alignment": 5
+  },
+  "analysis": {
+    "scope_coverage": "As features cobrem a maioria das funcionalidades descritas no épico, mas há uma falta de detalhamento sobre a integração com GitHub, Slack e Teams, que são mencionadas no épico mas não detalhadas nas features.",
+    "chunk_coverage": "A maioria dos chunks de contexto é abordada, mas a informação sobre o churn rate < 5% mensal não é explicitamente tratada em nenhuma das features, o que poderia ser relevante para a gestão de usuários e adoção da plataforma.",
+    "granularity": "Cada feature é bem definida e representa uma única unidade de valor, coesa e testável. Não há épicos disfarçados nem tarefas excessivamente pequenas.",
+    "epic_fidelity": "As features em geral aderem ao escopo do épico, mas a feature de 'Desenvolvimento de Sistema de Pagamento e Gestão de Planos' introduz um novo escopo que não é explicitamente mencionado no épico.",
+    "clarity": "Os títulos e descrições das features são claros, mas algumas descrições poderiam ser mais detalhadas para evitar ambiguidades, especialmente na parte de integrações e segurança de dados.",
+    "technical_feasibility": "As features são tecnicamente desafiadoras, mas realistas, exceto pela alta expectativa de precisão da IA e integrações complexas sem detalhamento suficiente sobre tratamento de exceções e falhas.",
+    "business_alignment": "As features alinham-se bem com os objetivos de negócio descritos no épico, focando em automação, integração e melhoria da experiência do usuário."
+  },
+  "red_flags": {
+    "missing_from_epic": [
+      "Integração com GitHub, Slack e Teams"
+    ],
+    "missing_from_chunks": [
+      "Churn rate < 5% mensal"
+    ],
+    "redundant_features": [],
+    "scope_creep_issues": [
+      "Desenvolvimento de Sistema de Pagamento e Gestão de Planos"
+    ]
+  },
+  "recommendations": {
+    "immediate_improvements": [
+      "Incluir detalhamento sobre integração com GitHub, Slack e Teams nas features existentes ou criar uma nova feature específica.",
+      "Adicionar métricas e monitoramento relacionados ao churn rate nas features de gestão de usuários."
+    ],
+    "prompt_optimizations": [
+      "Melhorar o prompt de geração de features para incluir explicitamente todos os sistemas e ferramentas mencionados no épico.",
+      "Incluir diretrizes para detalhamento de integrações e tratamento de exceções."
+    ]
+  },
+  "overall_score": 4.0
+}
